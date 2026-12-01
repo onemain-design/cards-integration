@@ -1,9 +1,7 @@
 {
   "schemaVersion": 1,
   "files": [
-    "_next/static/O7CxtfmfugR_PRHp1fV6h/_buildManifest.js",
-    "_next/static/O7CxtfmfugR_PRHp1fV6h/_ssgManifest.js",
-    "_next/static/chunks/256.255069c12dff7755.js",
+    "_next/static/chunks/256.87e6161dec48e03b.js",
     "_next/static/chunks/548.a2a20fd52529d14e.js",
     "_next/static/chunks/599.f3938da6f8765e00.js",
     "_next/static/chunks/741-71721fdf07702ab7.js",
@@ -13,7 +11,7 @@
     "_next/static/chunks/app/_global-error/page-d786ba6306178164.js",
     "_next/static/chunks/app/_not-found/page-1b6db08dbd8ab190.js",
     "_next/static/chunks/app/layout-db4266c301b14995.js",
-    "_next/static/chunks/app/page-e3c8562e34099d51.js",
+    "_next/static/chunks/app/page-c67f5223adbe3a3f.js",
     "_next/static/chunks/framework-d8c1fd682d77984a.js",
     "_next/static/chunks/main-03a85d194f5f7360.js",
     "_next/static/chunks/main-app-204574d2d58411e5.js",
@@ -23,13 +21,15 @@
     "_next/static/chunks/next/dist/client/components/builtin/not-found-d786ba6306178164.js",
     "_next/static/chunks/next/dist/client/components/builtin/unauthorized-d786ba6306178164.js",
     "_next/static/chunks/polyfills-42372ed130431b0a.js",
-    "_next/static/chunks/webpack-d83f412c95c2ef94.js",
+    "_next/static/chunks/webpack-824e3fa23acb4a93.js",
     "_next/static/css/0f55afc5fc9f86a3.css",
     "_next/static/css/2595ad804c84e9d5.css",
     "_next/static/css/4e2f230e5c398b34.css",
     "_next/static/css/a7cc71db4a27b6de.css",
     "_next/static/css/a9d9a16b90f532ea.css",
     "_next/static/css/be4723ae44c2f483.css",
-    "_next/static/css/fa977ac7242fa0f4.css"
+    "_next/static/css/fa977ac7242fa0f4.css",
+    "_next/static/xd3zF0TpdPjPXqVcqXZsu/_buildManifest.js",
+    "_next/static/xd3zF0TpdPjPXqVcqXZsu/_ssgManifest.js"
   ]
 }
