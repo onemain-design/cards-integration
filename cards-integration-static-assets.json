@@ -1,19 +1,17 @@
 {
   "schemaVersion": 1,
   "files": [
-    "_next/static/c6F9IpEt8HR15Ox_4tghk/_buildManifest.js",
-    "_next/static/c6F9IpEt8HR15Ox_4tghk/_ssgManifest.js",
     "_next/static/chunks/256.255069c12dff7755.js",
     "_next/static/chunks/548.a2a20fd52529d14e.js",
     "_next/static/chunks/599.f3938da6f8765e00.js",
+    "_next/static/chunks/741-71721fdf07702ab7.js",
     "_next/static/chunks/75504863-836682d19b9357f0.js",
-    "_next/static/chunks/761-2061e9ead5d37631.js",
     "_next/static/chunks/87c73c54-fe9448718f10265c.js",
     "_next/static/chunks/968-eeed3de740951a3e.js",
     "_next/static/chunks/app/_global-error/page-d786ba6306178164.js",
     "_next/static/chunks/app/_not-found/page-1b6db08dbd8ab190.js",
     "_next/static/chunks/app/layout-db4266c301b14995.js",
-    "_next/static/chunks/app/page-490945b029043273.js",
+    "_next/static/chunks/app/page-f212382e3e1e2b40.js",
     "_next/static/chunks/framework-d8c1fd682d77984a.js",
     "_next/static/chunks/main-03a85d194f5f7360.js",
     "_next/static/chunks/main-app-204574d2d58411e5.js",
@@ -30,6 +28,8 @@
     "_next/static/css/a7cc71db4a27b6de.css",
     "_next/static/css/a9d9a16b90f532ea.css",
     "_next/static/css/be4723ae44c2f483.css",
-    "_next/static/css/fa977ac7242fa0f4.css"
+    "_next/static/css/fa977ac7242fa0f4.css",
+    "_next/static/r_thI7lPHpd5DIYoY2SWJ/_buildManifest.js",
+    "_next/static/r_thI7lPHpd5DIYoY2SWJ/_ssgManifest.js"
   ]
 }
